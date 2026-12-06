@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.3"
-android-baseline = "1.6.0-alpha02"
+android-baseline = "1.6.0-alpha03"
 android-compileSdk = "37"
 # The androidx Compose 1.13 libraries need the minor API level 37.1 at compile time. This does
 # not change the behaviour at run time: targetSdk sets that.
