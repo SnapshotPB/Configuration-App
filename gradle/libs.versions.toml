@@ -33,7 +33,7 @@ kotlinx-coroutines = "1.11.0"
 kotlinx-datetime = "0.8.0"
 kotlinx-io = "0.9.3"
 kotlinx-serialization = "1.13.0"
-ktor = "3.6.1"
+ktor = "3.6.2"
 # material3 1.13.0-rc01 is the material3 version of Compose Multiplatform 1.13.0-rc01.
 # The iPhone Duo plan needs Compose 1.13 for the fix of the fold crash (docs/iphone-duo-plan.md).
 # Change both to 1.13.0 when that version is stable.
